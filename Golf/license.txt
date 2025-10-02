@@ -1,0 +1,11 @@
+Model Information:
+* title:	Golf Kart | DAE IGP | MoustacheKart
+* source:	https://sketchfab.com/3d-models/golf-kart-dae-igp-moustachekart-4c961dfb4e9748539a18d2838d35d1a5
+* author:	Félicien Lebegge (https://sketchfab.com/felicienlebegge)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Golf Kart | DAE IGP | MoustacheKart" (https://sketchfab.com/3d-models/golf-kart-dae-igp-moustachekart-4c961dfb4e9748539a18d2838d35d1a5) by Félicien Lebegge (https://sketchfab.com/felicienlebegge) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
